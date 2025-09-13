@@ -1,0 +1,26 @@
+﻿@{
+    ViewData["Title"] = "Google Response";
+    var claims = ViewBag.Claims as IEnumerable<dynamic>;
+}
+
+<h2>Google Login Successful 🎉</h2>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Claim Type</th>
+            <th>Claim Value</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var claim in claims)
+        {
+            <tr>
+                <td>@claim.Type</td>
+                <td>@claim.Value</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<a class="btn btn-danger" href="/Auth/Logout">Logout</a>

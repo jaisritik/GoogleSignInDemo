@@ -1,0 +1,36 @@
+﻿@model GoogleSignInDemo.Models.Employee
+
+@{
+    ViewData["Title"] = "GetEmployeeById";
+}
+
+<h1>GetEmployeeById</h1>
+
+<div>
+    <h4>Employee</h4>
+    <hr />
+    <dl class="row">
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.Name)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.Name)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.Email)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.Email)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.DOB)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.DOB)
+        </dd>
+    </dl>
+</div>
+<div>
+    <a asp-action="UpdateEmployee" asp-route-id="@Model?.Id">Edit</a> |
+    <a asp-action="GetAllEmployee">Back to List</a>
+</div>
